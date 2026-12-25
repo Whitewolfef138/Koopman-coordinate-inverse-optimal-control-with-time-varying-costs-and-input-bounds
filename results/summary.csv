@@ -1,0 +1,801 @@
+scope,system,method,mode,metric,seed_mean,seed_sd,seeds_contributing,total_seeds,valid_cases,total_cases
+test,linear,Central planner,OL,objective,10.202641255273816,0.27007190601152486,5,5,75,75
+test,linear,Central planner,OL,gap_pct,0.0,0.0,5,5,75,75
+test,linear,Central planner,OL,control_rmse,0.0,0.0,5,5,75,75
+test,linear,Central planner,OL,prediction_nrmse,9.247305303577433e-17,3.3053441310033558e-18,5,5,75,75
+test,linear,Central planner,OL,terminal_state,0.1303148572575039,0.01232662217418415,5,5,75,75
+test,linear,Central planner,OL,position_error,,,0,5,0,75
+test,linear,Central planner,OL,attitude_error,,,0,5,0,75
+test,linear,Central planner,OL,q_value_nrmse,0.0,0.0,5,5,75,75
+test,linear,Central planner,OL,stationary_fraction,1.0,0.0,5,5,75,75
+test,linear,Central planner,OL,max_stationarity,5.0306155693902166e-09,5.865488032578458e-10,5,5,75,75
+test,linear,Central planner,OL,seconds,0.0016175149608170613,0.00023623189158837824,5,5,75,75
+test,linear,Central planner,OL,input_energy,0.40868138917404256,0.03711092628328972,5,5,75,75
+test,linear,Central planner,OL,bound_fraction,0.048095238095238094,0.013111461811674632,5,5,75,75
+test,linear,Central planner,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,linear,Central planner,RH,objective,10.202641255273816,0.27007190601152514,5,5,75,75
+test,linear,Central planner,RH,gap_pct,-2.3684757858670005e-15,3.752196140649204e-15,5,5,75,75
+test,linear,Central planner,RH,control_rmse,1.3788489036441571e-09,1.1071538104303931e-10,5,5,75,75
+test,linear,Central planner,RH,prediction_nrmse,0.0,0.0,5,5,75,75
+test,linear,Central planner,RH,terminal_state,0.13031485722684355,0.012326622169629415,5,5,75,75
+test,linear,Central planner,RH,position_error,,,0,5,0,75
+test,linear,Central planner,RH,attitude_error,,,0,5,0,75
+test,linear,Central planner,RH,q_value_nrmse,0.0,0.0,5,5,75,75
+test,linear,Central planner,RH,stationary_fraction,1.0,0.0,5,5,75,75
+test,linear,Central planner,RH,max_stationarity,6.2001122428344275e-09,8.780854285779649e-10,5,5,75,75
+test,linear,Central planner,RH,seconds,0.005732945520236779,0.0005358107811131322,5,5,75,75
+test,linear,Central planner,RH,input_energy,0.40868138902112666,0.03711092622007587,5,5,75,75
+test,linear,Central planner,RH,bound_fraction,0.048095238095238094,0.013111461811674632,5,5,75,75
+test,linear,Central planner,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,linear,Proposed lifted,OL,objective,10.202682165287333,0.270078829936494,5,5,75,75
+test,linear,Proposed lifted,OL,gap_pct,0.0004155355240564873,0.00012387959131204238,5,5,75,75
+test,linear,Proposed lifted,OL,control_rmse,0.0009104048283293958,0.00010347111402933227,5,5,75,75
+test,linear,Proposed lifted,OL,prediction_nrmse,0.00011487656256013944,1.805952675481702e-05,5,5,75,75
+test,linear,Proposed lifted,OL,terminal_state,0.130367731903055,0.012334090749025112,5,5,75,75
+test,linear,Proposed lifted,OL,position_error,,,0,5,0,75
+test,linear,Proposed lifted,OL,attitude_error,,,0,5,0,75
+test,linear,Proposed lifted,OL,q_value_nrmse,0.2550247301507564,0.05237606772721494,5,5,75,75
+test,linear,Proposed lifted,OL,stationary_fraction,1.0,0.0,5,5,75,75
+test,linear,Proposed lifted,OL,max_stationarity,5.213374857950587e-08,8.657686851425795e-09,5,5,75,75
+test,linear,Proposed lifted,OL,seconds,0.008215496573344961,0.0003703060646040768,5,5,75,75
+test,linear,Proposed lifted,OL,input_energy,0.4087266701301699,0.037182761899343046,5,5,75,75
+test,linear,Proposed lifted,OL,bound_fraction,0.048095238095238094,0.013111461811674632,5,5,75,75
+test,linear,Proposed lifted,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,linear,Proposed lifted,RH,objective,10.202680931776147,0.2700778329460818,5,5,75,75
+test,linear,Proposed lifted,RH,gap_pct,0.0004045432905221228,0.00011818405081070755,5,5,75,75
+test,linear,Proposed lifted,RH,control_rmse,0.0009068864366599632,0.00010524245112647742,5,5,75,75
+test,linear,Proposed lifted,RH,prediction_nrmse,1.656746630872541e-05,4.296658281810883e-06,5,5,75,75
+test,linear,Proposed lifted,RH,terminal_state,0.13037190075009888,0.01232186704199181,5,5,75,75
+test,linear,Proposed lifted,RH,position_error,,,0,5,0,75
+test,linear,Proposed lifted,RH,attitude_error,,,0,5,0,75
+test,linear,Proposed lifted,RH,q_value_nrmse,0.2550247301507564,0.05237606772721494,5,5,75,75
+test,linear,Proposed lifted,RH,stationary_fraction,1.0,0.0,5,5,75,75
+test,linear,Proposed lifted,RH,max_stationarity,2.0784110128985183e-07,1.6960213156383682e-08,5,5,75,75
+test,linear,Proposed lifted,RH,seconds,0.0362957983732728,0.002240598244219529,5,5,75,75
+test,linear,Proposed lifted,RH,input_energy,0.40871465204877316,0.037136024168153536,5,5,75,75
+test,linear,Proposed lifted,RH,bound_fraction,0.048095238095238094,0.013111461811674632,5,5,75,75
+test,linear,Proposed lifted,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,linear,Proposed manifold,OL,objective,10.202682165272183,0.2700788299493321,5,5,75,75
+test,linear,Proposed manifold,OL,gap_pct,0.00041553543676098315,0.00012387966610789567,5,5,75,75
+test,linear,Proposed manifold,OL,control_rmse,0.0009104046855680341,0.00010347111090231604,5,5,75,75
+test,linear,Proposed manifold,OL,prediction_nrmse,0.00011487657257012577,1.8059528116659834e-05,5,5,75,75
+test,linear,Proposed manifold,OL,terminal_state,0.13036773209447974,0.012334090715607551,5,5,75,75
+test,linear,Proposed manifold,OL,position_error,,,0,5,0,75
+test,linear,Proposed manifold,OL,attitude_error,,,0,5,0,75
+test,linear,Proposed manifold,OL,q_value_nrmse,0.25502472997206416,0.05237606842149693,5,5,75,75
+test,linear,Proposed manifold,OL,stationary_fraction,1.0,0.0,5,5,75,75
+test,linear,Proposed manifold,OL,max_stationarity,5.1578486267252715e-08,7.474501938365084e-09,5,5,75,75
+test,linear,Proposed manifold,OL,seconds,0.00792267560037241,0.00037410042420275705,5,5,75,75
+test,linear,Proposed manifold,OL,input_energy,0.40872666989657375,0.037182762068808745,5,5,75,75
+test,linear,Proposed manifold,OL,bound_fraction,0.048095238095238094,0.013111461811674632,5,5,75,75
+test,linear,Proposed manifold,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,linear,Proposed manifold,RH,objective,10.202680931780021,0.27007783295146826,5,5,75,75
+test,linear,Proposed manifold,RH,gap_pct,0.00040454332904478935,0.00011818415407972998,5,5,75,75
+test,linear,Proposed manifold,RH,control_rmse,0.000906886463045365,0.00010524253705706914,5,5,75,75
+test,linear,Proposed manifold,RH,prediction_nrmse,1.6567466313363668e-05,4.296658271451406e-06,5,5,75,75
+test,linear,Proposed manifold,RH,terminal_state,0.1303719007456507,0.012321867044705457,5,5,75,75
+test,linear,Proposed manifold,RH,position_error,,,0,5,0,75
+test,linear,Proposed manifold,RH,attitude_error,,,0,5,0,75
+test,linear,Proposed manifold,RH,q_value_nrmse,0.25502472997206416,0.05237606842149693,5,5,75,75
+test,linear,Proposed manifold,RH,stationary_fraction,1.0,0.0,5,5,75,75
+test,linear,Proposed manifold,RH,max_stationarity,2.0784176768278796e-07,1.6959837005574938e-08,5,5,75,75
+test,linear,Proposed manifold,RH,seconds,0.03591023172009348,0.0030892769970453193,5,5,75,75
+test,linear,Proposed manifold,RH,input_energy,0.4087146518359511,0.037136024151921264,5,5,75,75
+test,linear,Proposed manifold,RH,bound_fraction,0.048095238095238094,0.013111461811674632,5,5,75,75
+test,linear,Proposed manifold,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,linear,Fernandez-Ayala,OL,objective,10.244129578856388,0.2716450950647479,5,5,75,75
+test,linear,Fernandez-Ayala,OL,gap_pct,0.44723883837137013,0.13403072173443278,5,5,75,75
+test,linear,Fernandez-Ayala,OL,control_rmse,0.019742904881403962,0.002535188776608395,5,5,75,75
+test,linear,Fernandez-Ayala,OL,prediction_nrmse,0.00011263166678153104,1.670434254545168e-05,5,5,75,75
+test,linear,Fernandez-Ayala,OL,terminal_state,0.13414829228655026,0.01115573675519754,5,5,75,75
+test,linear,Fernandez-Ayala,OL,position_error,,,0,5,0,75
+test,linear,Fernandez-Ayala,OL,attitude_error,,,0,5,0,75
+test,linear,Fernandez-Ayala,OL,q_value_nrmse,0.5967735008806712,0.07791418413468437,5,5,75,75
+test,linear,Fernandez-Ayala,OL,stationary_fraction,1.0,0.0,5,5,75,75
+test,linear,Fernandez-Ayala,OL,max_stationarity,3.958828421777753e-08,4.668458450233585e-09,5,5,75,75
+test,linear,Fernandez-Ayala,OL,seconds,0.007536312266408156,0.000496761129036752,5,5,75,75
+test,linear,Fernandez-Ayala,OL,input_energy,0.37114656678093627,0.038991414334839276,5,5,75,75
+test,linear,Fernandez-Ayala,OL,bound_fraction,0.03761904761904762,0.011343932618639616,5,5,75,75
+test,linear,Fernandez-Ayala,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,linear,Fernandez-Ayala,RH,objective,10.244142265801878,0.2717146410091562,5,5,75,75
+test,linear,Fernandez-Ayala,RH,gap_pct,0.4475739410972632,0.1346178622681212,5,5,75,75
+test,linear,Fernandez-Ayala,RH,control_rmse,0.019742249183024106,0.0025409880778922366,5,5,75,75
+test,linear,Fernandez-Ayala,RH,prediction_nrmse,1.5578263691816072e-05,3.3462411198551975e-06,5,5,75,75
+test,linear,Fernandez-Ayala,RH,terminal_state,0.13415132870199756,0.011144809454257807,5,5,75,75
+test,linear,Fernandez-Ayala,RH,position_error,,,0,5,0,75
+test,linear,Fernandez-Ayala,RH,attitude_error,,,0,5,0,75
+test,linear,Fernandez-Ayala,RH,q_value_nrmse,0.5967735008806712,0.07791418413468437,5,5,75,75
+test,linear,Fernandez-Ayala,RH,stationary_fraction,1.0,0.0,5,5,75,75
+test,linear,Fernandez-Ayala,RH,max_stationarity,2.0161360880252785e-07,1.0775237821234033e-08,5,5,75,75
+test,linear,Fernandez-Ayala,RH,seconds,0.03313770940003451,0.0014486623402968253,5,5,75,75
+test,linear,Fernandez-Ayala,RH,input_energy,0.37115141462503565,0.03897457369947363,5,5,75,75
+test,linear,Fernandez-Ayala,RH,bound_fraction,0.03761904761904762,0.011343932618639616,5,5,75,75
+test,linear,Fernandez-Ayala,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,linear,Jabbari Asl,OL,objective,10.378241324261042,0.28791174350366366,5,5,75,75
+test,linear,Jabbari Asl,OL,gap_pct,1.8791849834687369,0.5365697761807382,5,5,75,75
+test,linear,Jabbari Asl,OL,control_rmse,0.04348173114304951,0.0049476086666204,5,5,75,75
+test,linear,Jabbari Asl,OL,prediction_nrmse,2.041486689115199e-17,6.5245739871704634e-18,5,5,75,75
+test,linear,Jabbari Asl,OL,terminal_state,0.13902575567570957,0.01176362256736357,5,5,75,75
+test,linear,Jabbari Asl,OL,position_error,,,0,5,0,75
+test,linear,Jabbari Asl,OL,attitude_error,,,0,5,0,75
+test,linear,Jabbari Asl,OL,q_value_nrmse,0.3936656852345087,0.09744853219207018,5,5,75,75
+test,linear,Jabbari Asl,OL,stationary_fraction,1.0,0.0,5,5,75,75
+test,linear,Jabbari Asl,OL,max_stationarity,4.641578850662914e-08,6.619668495640879e-09,5,5,75,75
+test,linear,Jabbari Asl,OL,seconds,0.006509356719713348,0.000232026257807924,5,5,75,75
+test,linear,Jabbari Asl,OL,input_energy,0.3196049185913524,0.04095403354012554,5,5,75,75
+test,linear,Jabbari Asl,OL,bound_fraction,0.02357142857142857,0.00804783037197884,5,5,75,75
+test,linear,Jabbari Asl,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,linear,Jabbari Asl,RH,objective,10.378241324261042,0.28791174350366366,5,5,75,75
+test,linear,Jabbari Asl,RH,gap_pct,1.8791849834687369,0.5365697761807382,5,5,75,75
+test,linear,Jabbari Asl,RH,control_rmse,0.04348173114304951,0.0049476086666204,5,5,75,75
+test,linear,Jabbari Asl,RH,prediction_nrmse,4.769070465955586e-18,8.986719290418426e-19,5,5,75,75
+test,linear,Jabbari Asl,RH,terminal_state,0.13902575567570957,0.01176362256736357,5,5,75,75
+test,linear,Jabbari Asl,RH,position_error,,,0,5,0,75
+test,linear,Jabbari Asl,RH,attitude_error,,,0,5,0,75
+test,linear,Jabbari Asl,RH,q_value_nrmse,0.3936656852345087,0.09744853219207018,5,5,75,75
+test,linear,Jabbari Asl,RH,stationary_fraction,1.0,0.0,5,5,75,75
+test,linear,Jabbari Asl,RH,max_stationarity,4.641578851558031e-08,6.619668490282139e-09,5,5,75,75
+test,linear,Jabbari Asl,RH,seconds,0.019713724947262867,0.0007829614032412493,5,5,75,75
+test,linear,Jabbari Asl,RH,input_energy,0.3196049185913524,0.04095403354012554,5,5,75,75
+test,linear,Jabbari Asl,RH,bound_fraction,0.02357142857142857,0.00804783037197884,5,5,75,75
+test,linear,Jabbari Asl,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,linear,Annealed planner,OL,objective,13.166579847313766,0.8625244263712979,5,5,75,75
+test,linear,Annealed planner,OL,gap_pct,30.795991030057348,4.498530199791187,5,5,75,75
+test,linear,Annealed planner,OL,control_rmse,0.25731724820194657,0.01452429849744065,5,5,75,75
+test,linear,Annealed planner,OL,prediction_nrmse,0.0003641718153615488,0.0001814201533929381,5,5,75,75
+test,linear,Annealed planner,OL,terminal_state,0.15248658943007629,0.01030066603234528,5,5,75,75
+test,linear,Annealed planner,OL,position_error,,,0,5,0,75
+test,linear,Annealed planner,OL,attitude_error,,,0,5,0,75
+test,linear,Annealed planner,OL,q_value_nrmse,0.2550247301507564,0.05237606772721494,5,5,75,75
+test,linear,Annealed planner,OL,stationary_fraction,0.0,0.0,5,5,75,75
+test,linear,Annealed planner,OL,max_stationarity,0.7385570725664117,0.10620630191331075,5,5,75,75
+test,linear,Annealed planner,OL,seconds,0.006581928879507662,0.0004760540154180745,5,5,75,75
+test,linear,Annealed planner,OL,input_energy,0.5176011022405794,0.04454070568633309,5,5,75,75
+test,linear,Annealed planner,OL,bound_fraction,0.0,0.0,5,5,75,75
+test,linear,Annealed planner,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,linear,Annealed planner,RH,objective,10.76621709861546,0.28709881207067667,5,5,75,75
+test,linear,Annealed planner,RH,gap_pct,7.948524491954849,1.9247697153489962,5,5,75,75
+test,linear,Annealed planner,RH,control_rmse,0.11836622744090688,0.0012961401752049717,5,5,75,75
+test,linear,Annealed planner,RH,prediction_nrmse,3.636554338276089e-05,1.2275303589551043e-05,5,5,75,75
+test,linear,Annealed planner,RH,terminal_state,0.1312714829034066,0.013320561541953997,5,5,75,75
+test,linear,Annealed planner,RH,position_error,,,0,5,0,75
+test,linear,Annealed planner,RH,attitude_error,,,0,5,0,75
+test,linear,Annealed planner,RH,q_value_nrmse,0.2550247301507564,0.05237606772721494,5,5,75,75
+test,linear,Annealed planner,RH,stationary_fraction,0.035714285714285705,0.0,5,5,75,75
+test,linear,Annealed planner,RH,max_stationarity,0.7525586469222044,0.07916529078726511,5,5,75,75
+test,linear,Annealed planner,RH,seconds,0.08573148214656005,0.007996423532716455,5,5,75,75
+test,linear,Annealed planner,RH,input_energy,0.4221053041056308,0.03323960415913858,5,5,75,75
+test,linear,Annealed planner,RH,bound_fraction,0.0,0.0,5,5,75,75
+test,linear,Annealed planner,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,bilinear,Central planner,OL,objective,1.1831765303784363,0.2504037512840502,5,5,75,75
+test,bilinear,Central planner,OL,gap_pct,0.0,0.0,5,5,75,75
+test,bilinear,Central planner,OL,control_rmse,0.0,0.0,5,5,75,75
+test,bilinear,Central planner,OL,prediction_nrmse,1.3190680536745024e-17,2.422102966356595e-18,5,5,75,75
+test,bilinear,Central planner,OL,terminal_state,0.013700743089247102,0.0018294862035264372,5,5,75,75
+test,bilinear,Central planner,OL,position_error,,,0,5,0,75
+test,bilinear,Central planner,OL,attitude_error,,,0,5,0,75
+test,bilinear,Central planner,OL,q_value_nrmse,0.0,0.0,5,5,75,75
+test,bilinear,Central planner,OL,stationary_fraction,1.0,0.0,5,5,75,75
+test,bilinear,Central planner,OL,max_stationarity,5.4241911888001465e-17,1.436156240966681e-17,5,5,75,75
+test,bilinear,Central planner,OL,seconds,0.0010664683598830987,0.0001934868555360295,5,5,75,75
+test,bilinear,Central planner,OL,input_energy,0.009385306281175792,0.0032434148247427247,5,5,75,75
+test,bilinear,Central planner,OL,bound_fraction,0.0,0.0,5,5,75,75
+test,bilinear,Central planner,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,bilinear,Central planner,RH,objective,1.1831765303784363,0.2504037512840502,5,5,75,75
+test,bilinear,Central planner,RH,gap_pct,0.0,1.7358025238735568e-15,5,5,75,75
+test,bilinear,Central planner,RH,control_rmse,1.6469820383864913e-17,3.3013905021946257e-18,5,5,75,75
+test,bilinear,Central planner,RH,prediction_nrmse,5.1424360244277915e-19,6.370185556623688e-19,5,5,75,75
+test,bilinear,Central planner,RH,terminal_state,0.013700743089247102,0.0018294862035264372,5,5,75,75
+test,bilinear,Central planner,RH,position_error,,,0,5,0,75
+test,bilinear,Central planner,RH,attitude_error,,,0,5,0,75
+test,bilinear,Central planner,RH,q_value_nrmse,0.0,0.0,5,5,75,75
+test,bilinear,Central planner,RH,stationary_fraction,1.0,0.0,5,5,75,75
+test,bilinear,Central planner,RH,max_stationarity,5.838500978979274e-17,1.7023379446116854e-17,5,5,75,75
+test,bilinear,Central planner,RH,seconds,0.005605442293259937,0.0008016989793480056,5,5,75,75
+test,bilinear,Central planner,RH,input_energy,0.009385306281175792,0.0032434148247427242,5,5,75,75
+test,bilinear,Central planner,RH,bound_fraction,0.0,0.0,5,5,75,75
+test,bilinear,Central planner,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,bilinear,Proposed lifted,OL,objective,1.1831765428233454,0.25040374758933787,5,5,75,75
+test,bilinear,Proposed lifted,OL,gap_pct,1.0670291059611259e-06,7.552510132901643e-07,5,5,75,75
+test,bilinear,Proposed lifted,OL,control_rmse,1.6410314648359004e-05,5.02904336250157e-06,5,5,75,75
+test,bilinear,Proposed lifted,OL,prediction_nrmse,1.7105150106742262e-05,4.358663137616259e-06,5,5,75,75
+test,bilinear,Proposed lifted,OL,terminal_state,0.013700746947670974,0.0018293666217855684,5,5,75,75
+test,bilinear,Proposed lifted,OL,position_error,,,0,5,0,75
+test,bilinear,Proposed lifted,OL,attitude_error,,,0,5,0,75
+test,bilinear,Proposed lifted,OL,q_value_nrmse,0.0004840733249724605,0.00018607557145469778,5,5,75,75
+test,bilinear,Proposed lifted,OL,stationary_fraction,1.0,0.0,5,5,75,75
+test,bilinear,Proposed lifted,OL,max_stationarity,1.5528216175730866e-08,5.1004673502750486e-09,5,5,75,75
+test,bilinear,Proposed lifted,OL,seconds,0.0037713822666167593,0.00045601204374508253,5,5,75,75
+test,bilinear,Proposed lifted,OL,input_energy,0.009385208584006028,0.0032446368835340714,5,5,75,75
+test,bilinear,Proposed lifted,OL,bound_fraction,0.0,0.0,5,5,75,75
+test,bilinear,Proposed lifted,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,bilinear,Proposed lifted,RH,objective,1.1831765422284075,0.2504037478784087,5,5,75,75
+test,bilinear,Proposed lifted,RH,gap_pct,1.0793957319066296e-06,8.677144306404001e-07,5,5,75,75
+test,bilinear,Proposed lifted,RH,control_rmse,1.6016104152580773e-05,6.3684034541614275e-06,5,5,75,75
+test,bilinear,Proposed lifted,RH,prediction_nrmse,3.6595571548814156e-06,9.51399598232039e-07,5,5,75,75
+test,bilinear,Proposed lifted,RH,terminal_state,0.013700753262838502,0.0018293673676001822,5,5,75,75
+test,bilinear,Proposed lifted,RH,position_error,,,0,5,0,75
+test,bilinear,Proposed lifted,RH,attitude_error,,,0,5,0,75
+test,bilinear,Proposed lifted,RH,q_value_nrmse,0.0004840733249724605,0.00018607557145469778,5,5,75,75
+test,bilinear,Proposed lifted,RH,stationary_fraction,1.0,0.0,5,5,75,75
+test,bilinear,Proposed lifted,RH,max_stationarity,1.8593351672584622e-07,2.8198965659049712e-09,5,5,75,75
+test,bilinear,Proposed lifted,RH,seconds,0.02070519397345682,0.0026331656825596354,5,5,75,75
+test,bilinear,Proposed lifted,RH,input_energy,0.009385155440513554,0.0032448773578242353,5,5,75,75
+test,bilinear,Proposed lifted,RH,bound_fraction,0.0,0.0,5,5,75,75
+test,bilinear,Proposed lifted,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,bilinear,Proposed manifold,OL,objective,1.1831765428233454,0.25040374758933787,5,5,75,75
+test,bilinear,Proposed manifold,OL,gap_pct,1.0670291059611259e-06,7.552510132901643e-07,5,5,75,75
+test,bilinear,Proposed manifold,OL,control_rmse,1.6410314648359004e-05,5.02904336250157e-06,5,5,75,75
+test,bilinear,Proposed manifold,OL,prediction_nrmse,1.7105150106742262e-05,4.358663137616259e-06,5,5,75,75
+test,bilinear,Proposed manifold,OL,terminal_state,0.013700746947670974,0.0018293666217855684,5,5,75,75
+test,bilinear,Proposed manifold,OL,position_error,,,0,5,0,75
+test,bilinear,Proposed manifold,OL,attitude_error,,,0,5,0,75
+test,bilinear,Proposed manifold,OL,q_value_nrmse,0.0004840733249724605,0.00018607557145469778,5,5,75,75
+test,bilinear,Proposed manifold,OL,stationary_fraction,1.0,0.0,5,5,75,75
+test,bilinear,Proposed manifold,OL,max_stationarity,1.5528216175730866e-08,5.1004673502750486e-09,5,5,75,75
+test,bilinear,Proposed manifold,OL,seconds,0.0039830572397719765,0.0007568554382003465,5,5,75,75
+test,bilinear,Proposed manifold,OL,input_energy,0.009385208584006028,0.0032446368835340714,5,5,75,75
+test,bilinear,Proposed manifold,OL,bound_fraction,0.0,0.0,5,5,75,75
+test,bilinear,Proposed manifold,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,bilinear,Proposed manifold,RH,objective,1.1831765422284075,0.2504037478784087,5,5,75,75
+test,bilinear,Proposed manifold,RH,gap_pct,1.0793957319066296e-06,8.677144306404001e-07,5,5,75,75
+test,bilinear,Proposed manifold,RH,control_rmse,1.6016104152580773e-05,6.3684034541614275e-06,5,5,75,75
+test,bilinear,Proposed manifold,RH,prediction_nrmse,3.6595571548814156e-06,9.51399598232039e-07,5,5,75,75
+test,bilinear,Proposed manifold,RH,terminal_state,0.013700753262838502,0.0018293673676001822,5,5,75,75
+test,bilinear,Proposed manifold,RH,position_error,,,0,5,0,75
+test,bilinear,Proposed manifold,RH,attitude_error,,,0,5,0,75
+test,bilinear,Proposed manifold,RH,q_value_nrmse,0.0004840733249724605,0.00018607557145469778,5,5,75,75
+test,bilinear,Proposed manifold,RH,stationary_fraction,1.0,0.0,5,5,75,75
+test,bilinear,Proposed manifold,RH,max_stationarity,1.8593351672584622e-07,2.8198965659049712e-09,5,5,75,75
+test,bilinear,Proposed manifold,RH,seconds,0.021734230640383125,0.003666093226501306,5,5,75,75
+test,bilinear,Proposed manifold,RH,input_energy,0.009385155440513554,0.0032448773578242353,5,5,75,75
+test,bilinear,Proposed manifold,RH,bound_fraction,0.0,0.0,5,5,75,75
+test,bilinear,Proposed manifold,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,bilinear,Fernandez-Ayala,OL,objective,1.1836121840791374,0.25055808675019514,5,5,75,75
+test,bilinear,Fernandez-Ayala,OL,gap_pct,0.02706314105979768,0.007024571806840132,5,5,75,75
+test,bilinear,Fernandez-Ayala,OL,control_rmse,0.003391968906193264,0.0008005021061698195,5,5,75,75
+test,bilinear,Fernandez-Ayala,OL,prediction_nrmse,1.6941569083126657e-05,5.106568809496764e-06,5,5,75,75
+test,bilinear,Fernandez-Ayala,OL,terminal_state,0.013729802865653585,0.0018296919470394543,5,5,75,75
+test,bilinear,Fernandez-Ayala,OL,position_error,,,0,5,0,75
+test,bilinear,Fernandez-Ayala,OL,attitude_error,,,0,5,0,75
+test,bilinear,Fernandez-Ayala,OL,q_value_nrmse,40.164044295374595,23.597535691944792,5,5,75,75
+test,bilinear,Fernandez-Ayala,OL,stationary_fraction,1.0,0.0,5,5,75,75
+test,bilinear,Fernandez-Ayala,OL,max_stationarity,2.794106537794764e-08,1.248891033520014e-08,5,5,75,75
+test,bilinear,Fernandez-Ayala,OL,seconds,0.004208987705933395,0.0007995187252843524,5,5,75,75
+test,bilinear,Fernandez-Ayala,OL,input_energy,0.009234200445465301,0.003260340394868542,5,5,75,75
+test,bilinear,Fernandez-Ayala,OL,bound_fraction,0.0,0.0,5,5,75,75
+test,bilinear,Fernandez-Ayala,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,bilinear,Fernandez-Ayala,RH,objective,1.1836121829116761,0.2505580908577776,5,5,75,75
+test,bilinear,Fernandez-Ayala,RH,gap_pct,0.02706366530232736,0.007021363641794469,5,5,75,75
+test,bilinear,Fernandez-Ayala,RH,control_rmse,0.00339211062013531,0.0008013107418739686,5,5,75,75
+test,bilinear,Fernandez-Ayala,RH,prediction_nrmse,3.6889069653430497e-06,1.169886227673239e-06,5,5,75,75
+test,bilinear,Fernandez-Ayala,RH,terminal_state,0.013729804594753259,0.001829695694769097,5,5,75,75
+test,bilinear,Fernandez-Ayala,RH,position_error,,,0,5,0,75
+test,bilinear,Fernandez-Ayala,RH,attitude_error,,,0,5,0,75
+test,bilinear,Fernandez-Ayala,RH,q_value_nrmse,40.164044295374595,23.597535691944792,5,5,75,75
+test,bilinear,Fernandez-Ayala,RH,stationary_fraction,1.0,0.0,5,5,75,75
+test,bilinear,Fernandez-Ayala,RH,max_stationarity,2.6607668514199174e-07,1.026428962972906e-07,5,5,75,75
+test,bilinear,Fernandez-Ayala,RH,seconds,0.02239407277307085,0.0028380491594559394,5,5,75,75
+test,bilinear,Fernandez-Ayala,RH,input_energy,0.009234044377264137,0.003260539191251373,5,5,75,75
+test,bilinear,Fernandez-Ayala,RH,bound_fraction,0.0,0.0,5,5,75,75
+test,bilinear,Fernandez-Ayala,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,bilinear,Jabbari Asl,OL,objective,1.1878803623924694,0.25147178697636663,5,5,75,75
+test,bilinear,Jabbari Asl,OL,gap_pct,0.3080581878955089,0.1554651738076532,5,5,75,75
+test,bilinear,Jabbari Asl,OL,control_rmse,0.010863141552067948,0.0025278212579302097,5,5,75,75
+test,bilinear,Jabbari Asl,OL,prediction_nrmse,0.0,0.0,5,5,75,75
+test,bilinear,Jabbari Asl,OL,terminal_state,0.013833049913596959,0.0018349399868817136,5,5,75,75
+test,bilinear,Jabbari Asl,OL,position_error,,,0,5,0,75
+test,bilinear,Jabbari Asl,OL,attitude_error,,,0,5,0,75
+test,bilinear,Jabbari Asl,OL,q_value_nrmse,0.5138937183635013,0.15814182479352928,5,5,75,75
+test,bilinear,Jabbari Asl,OL,stationary_fraction,1.0,0.0,5,5,75,75
+test,bilinear,Jabbari Asl,OL,max_stationarity,1.2613838257555172e-08,4.031068936373842e-09,5,5,75,75
+test,bilinear,Jabbari Asl,OL,seconds,0.0037070305602780232,0.00033666994800814133,5,5,75,75
+test,bilinear,Jabbari Asl,OL,input_energy,0.006066263134723058,0.0028301419341653115,5,5,75,75
+test,bilinear,Jabbari Asl,OL,bound_fraction,0.0,0.0,5,5,75,75
+test,bilinear,Jabbari Asl,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,bilinear,Jabbari Asl,RH,objective,1.1878803623924694,0.25147178697636663,5,5,75,75
+test,bilinear,Jabbari Asl,RH,gap_pct,0.3080581878955089,0.1554651738076532,5,5,75,75
+test,bilinear,Jabbari Asl,RH,control_rmse,0.010863141552067948,0.0025278212579302097,5,5,75,75
+test,bilinear,Jabbari Asl,RH,prediction_nrmse,0.0,0.0,5,5,75,75
+test,bilinear,Jabbari Asl,RH,terminal_state,0.013833049913596959,0.0018349399868817136,5,5,75,75
+test,bilinear,Jabbari Asl,RH,position_error,,,0,5,0,75
+test,bilinear,Jabbari Asl,RH,attitude_error,,,0,5,0,75
+test,bilinear,Jabbari Asl,RH,q_value_nrmse,0.5138937183635013,0.15814182479352928,5,5,75,75
+test,bilinear,Jabbari Asl,RH,stationary_fraction,1.0,0.0,5,5,75,75
+test,bilinear,Jabbari Asl,RH,max_stationarity,1.2613838257555172e-08,4.031068936373842e-09,5,5,75,75
+test,bilinear,Jabbari Asl,RH,seconds,0.018919472172856333,0.0022715751556416784,5,5,75,75
+test,bilinear,Jabbari Asl,RH,input_energy,0.006066263134723058,0.0028301419341653115,5,5,75,75
+test,bilinear,Jabbari Asl,RH,bound_fraction,0.0,0.0,5,5,75,75
+test,bilinear,Jabbari Asl,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,bilinear,Annealed planner,OL,objective,1.6480946088005708,0.26984031520008095,5,5,75,75
+test,bilinear,Annealed planner,OL,gap_pct,136.84540481297972,105.69827108849275,5,5,75,75
+test,bilinear,Annealed planner,OL,control_rmse,0.15755772231200987,0.011836412788031984,5,5,75,75
+test,bilinear,Annealed planner,OL,prediction_nrmse,1.8827366583220547e-05,5.6118502476385985e-06,5,5,75,75
+test,bilinear,Annealed planner,OL,terminal_state,0.014300215599867883,0.0019843525854663624,5,5,75,75
+test,bilinear,Annealed planner,OL,position_error,,,0,5,0,75
+test,bilinear,Annealed planner,OL,attitude_error,,,0,5,0,75
+test,bilinear,Annealed planner,OL,q_value_nrmse,0.0004840733249724605,0.00018607557145469778,5,5,75,75
+test,bilinear,Annealed planner,OL,stationary_fraction,0.0,0.0,5,5,75,75
+test,bilinear,Annealed planner,OL,max_stationarity,0.39235522791080985,0.03668413846502984,5,5,75,75
+test,bilinear,Annealed planner,OL,seconds,0.005165798386636501,0.0005461931539615972,5,5,75,75
+test,bilinear,Annealed planner,OL,input_energy,0.09674824445327485,0.013723694102929167,5,5,75,75
+test,bilinear,Annealed planner,OL,bound_fraction,0.0,0.0,5,5,75,75
+test,bilinear,Annealed planner,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,bilinear,Annealed planner,RH,objective,1.3833405170158337,0.24861320773850623,5,5,75,75
+test,bilinear,Annealed planner,RH,gap_pct,59.71054415400282,22.848262807174695,5,5,75,75
+test,bilinear,Annealed planner,RH,control_rmse,0.10437739011310239,0.0032142068006271868,5,5,75,75
+test,bilinear,Annealed planner,RH,prediction_nrmse,6.621013385800273e-06,1.2204239151222167e-06,5,5,75,75
+test,bilinear,Annealed planner,RH,terminal_state,0.013791562522849887,0.001836123585667652,5,5,75,75
+test,bilinear,Annealed planner,RH,position_error,,,0,5,0,75
+test,bilinear,Annealed planner,RH,attitude_error,,,0,5,0,75
+test,bilinear,Annealed planner,RH,q_value_nrmse,0.0004840733249724605,0.00018607557145469778,5,5,75,75
+test,bilinear,Annealed planner,RH,stationary_fraction,0.028571428571428574,0.0,5,5,75,75
+test,bilinear,Annealed planner,RH,max_stationarity,0.5650028195005097,0.029809658555090653,5,5,75,75
+test,bilinear,Annealed planner,RH,seconds,0.07678774942702149,0.007366858253901789,5,5,75,75
+test,bilinear,Annealed planner,RH,input_energy,0.04674637679165074,0.004209153277957927,5,5,75,75
+test,bilinear,Annealed planner,RH,bound_fraction,0.0,0.0,5,5,75,75
+test,bilinear,Annealed planner,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,mobile,Central planner,OL,objective,6.375298400962924,0.34457566061640754,5,5,75,75
+test,mobile,Central planner,OL,gap_pct,0.0,0.0,5,5,75,75
+test,mobile,Central planner,OL,control_rmse,0.0,0.0,5,5,75,75
+test,mobile,Central planner,OL,prediction_nrmse,5.0957448968017023e-17,1.1130893708286489e-17,5,5,75,75
+test,mobile,Central planner,OL,terminal_state,0.017368003091266383,0.0014552510946275893,5,5,75,75
+test,mobile,Central planner,OL,position_error,0.010417792875036863,0.0008728507778799478,5,5,75,75
+test,mobile,Central planner,OL,attitude_error,0.0013105809793234982,0.00012033819952911793,5,5,75,75
+test,mobile,Central planner,OL,q_value_nrmse,0.0,0.0,5,5,75,75
+test,mobile,Central planner,OL,stationary_fraction,1.0,0.0,5,5,75,75
+test,mobile,Central planner,OL,max_stationarity,6.002303501468487e-07,2.103002770699464e-07,5,5,75,75
+test,mobile,Central planner,OL,seconds,0.21835950385371686,0.010861737784438443,5,5,75,75
+test,mobile,Central planner,OL,input_energy,4.311937085207106,0.40760248631093454,5,5,75,75
+test,mobile,Central planner,OL,bound_fraction,0.1047222222222222,0.0050537237218500715,5,5,75,75
+test,mobile,Central planner,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,mobile,Central planner,OL,terminal_pose_reached_pct,100.0,0.0,5,5,75,75
+test,mobile,Central planner,RH,objective,6.375298400950611,0.3445756605954515,5,5,75,75
+test,mobile,Central planner,RH,gap_pct,-9.220135765986015e-11,1.9347052824599054e-10,5,5,75,75
+test,mobile,Central planner,RH,control_rmse,1.433393174746446e-07,2.1186793111382073e-07,5,5,75,75
+test,mobile,Central planner,RH,prediction_nrmse,1.6170115211484783e-18,4.380862088310747e-19,5,5,75,75
+test,mobile,Central planner,RH,terminal_state,0.017368003860102194,0.0014552539038629744,5,5,75,75
+test,mobile,Central planner,RH,position_error,0.010417793125745778,0.0008728524901545135,5,5,75,75
+test,mobile,Central planner,RH,attitude_error,0.0013106263333976477,0.00012032852254034374,5,5,75,75
+test,mobile,Central planner,RH,q_value_nrmse,0.0,0.0,5,5,75,75
+test,mobile,Central planner,RH,stationary_fraction,1.0,0.0,5,5,75,75
+test,mobile,Central planner,RH,max_stationarity,7.175724010322176e-07,1.7180379994408334e-07,5,5,75,75
+test,mobile,Central planner,RH,seconds,0.3178477221991246,0.011638313687786533,5,5,75,75
+test,mobile,Central planner,RH,input_energy,4.311937194446348,0.4076023473025874,5,5,75,75
+test,mobile,Central planner,RH,bound_fraction,0.1047222222222222,0.0050537237218500715,5,5,75,75
+test,mobile,Central planner,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,mobile,Central planner,RH,terminal_pose_reached_pct,100.0,0.0,5,5,75,75
+test,mobile,Proposed lifted,OL,objective,6.646094775988859,0.3880253081948309,5,5,75,75
+test,mobile,Proposed lifted,OL,gap_pct,3.2976280660053554,1.0238796755441528,5,5,75,75
+test,mobile,Proposed lifted,OL,control_rmse,0.05951713071867112,0.021353656822116852,5,5,75,75
+test,mobile,Proposed lifted,OL,prediction_nrmse,0.02270902652033181,0.004751478710484192,5,5,75,75
+test,mobile,Proposed lifted,OL,terminal_state,0.05211009558113755,0.01108942778326993,5,5,75,75
+test,mobile,Proposed lifted,OL,position_error,0.030923109457122934,0.00665794755696179,5,5,75,75
+test,mobile,Proposed lifted,OL,attitude_error,0.015162420861863996,0.00644043120296512,5,5,75,75
+test,mobile,Proposed lifted,OL,q_value_nrmse,0.12828239370972117,0.041920905386040014,5,5,75,75
+test,mobile,Proposed lifted,OL,stationary_fraction,1.0,0.0,5,5,75,75
+test,mobile,Proposed lifted,OL,max_stationarity,6.111565115607902e-07,1.4985618448863318e-07,5,5,75,75
+test,mobile,Proposed lifted,OL,seconds,0.5015395283598142,0.05213153490789078,5,5,75,75
+test,mobile,Proposed lifted,OL,input_energy,4.206621406238353,0.3247180751554298,5,5,75,75
+test,mobile,Proposed lifted,OL,bound_fraction,0.10122222222222224,0.004781490805281092,5,5,75,75
+test,mobile,Proposed lifted,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,mobile,Proposed lifted,OL,terminal_pose_reached_pct,78.66666666666667,8.692269873603534,5,5,75,75
+test,mobile,Proposed lifted,RH,objective,6.395774521609127,0.34190905983717096,5,5,75,75
+test,mobile,Proposed lifted,RH,gap_pct,0.3422569146193674,0.0791988787458141,5,5,75,75
+test,mobile,Proposed lifted,RH,control_rmse,0.05575335872382061,0.028568654254310395,5,5,75,75
+test,mobile,Proposed lifted,RH,prediction_nrmse,0.00020847219536926533,2.671647946983978e-05,5,5,75,75
+test,mobile,Proposed lifted,RH,terminal_state,0.019760495672082497,0.0017235149353780792,5,5,75,75
+test,mobile,Proposed lifted,RH,position_error,0.011834457607822391,0.0010228091716384113,5,5,75,75
+test,mobile,Proposed lifted,RH,attitude_error,0.0026520228421185606,0.0015305198722367229,5,5,75,75
+test,mobile,Proposed lifted,RH,q_value_nrmse,0.12828239370972117,0.041920905386040014,5,5,75,75
+test,mobile,Proposed lifted,RH,stationary_fraction,1.0,0.0,5,5,75,75
+test,mobile,Proposed lifted,RH,max_stationarity,1.2341877222017386e-06,2.189797340088567e-07,5,5,75,75
+test,mobile,Proposed lifted,RH,seconds,2.193037609453313,0.1191863029173803,5,5,75,75
+test,mobile,Proposed lifted,RH,input_energy,4.220249414817493,0.3526335534342801,5,5,75,75
+test,mobile,Proposed lifted,RH,bound_fraction,0.10333333333333332,0.004705853985027062,5,5,75,75
+test,mobile,Proposed lifted,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,mobile,Proposed lifted,RH,terminal_pose_reached_pct,100.0,0.0,5,5,75,75
+test,mobile,Proposed manifold,OL,objective,6.385053021606888,0.3475627842995292,5,5,75,75
+test,mobile,Proposed manifold,OL,gap_pct,0.123825651726166,0.03167730723808687,5,5,75,75
+test,mobile,Proposed manifold,OL,control_rmse,0.014079108517521135,0.006929729324489981,5,5,75,75
+test,mobile,Proposed manifold,OL,prediction_nrmse,0.004807934890170187,0.0008745171012694025,5,5,75,75
+test,mobile,Proposed manifold,OL,terminal_state,0.02358953390958667,0.002141865844412123,5,5,75,75
+test,mobile,Proposed manifold,OL,position_error,0.014125483842767203,0.0012752428414036531,5,5,75,75
+test,mobile,Proposed manifold,OL,attitude_error,0.0035914436951235877,0.0008881876366495567,5,5,75,75
+test,mobile,Proposed manifold,OL,q_value_nrmse,0.03695157566853445,0.007181784013703872,5,5,75,75
+test,mobile,Proposed manifold,OL,stationary_fraction,1.0,0.0,5,5,75,75
+test,mobile,Proposed manifold,OL,max_stationarity,5.442916277620453e-07,1.6519795118583707e-07,5,5,75,75
+test,mobile,Proposed manifold,OL,seconds,0.37881633774639345,0.026438926941474965,5,5,75,75
+test,mobile,Proposed manifold,OL,input_energy,4.270358620750702,0.4103280636806348,5,5,75,75
+test,mobile,Proposed manifold,OL,bound_fraction,0.10333333333333332,0.006236095644623237,5,5,75,75
+test,mobile,Proposed manifold,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,mobile,Proposed manifold,OL,terminal_pose_reached_pct,100.0,0.0,5,5,75,75
+test,mobile,Proposed manifold,RH,objective,6.377574111924131,0.34456939096608286,5,5,75,75
+test,mobile,Proposed manifold,RH,gap_pct,0.04707227933845355,0.04457892836940299,5,5,75,75
+test,mobile,Proposed manifold,RH,control_rmse,0.012578372123534774,0.008178084155930935,5,5,75,75
+test,mobile,Proposed manifold,RH,prediction_nrmse,0.00020655043632288804,2.8299535102477358e-05,5,5,75,75
+test,mobile,Proposed manifold,RH,terminal_state,0.01931447778362382,0.0017905750489787201,5,5,75,75
+test,mobile,Proposed manifold,RH,position_error,0.011577738535178107,0.0010785427062473978,5,5,75,75
+test,mobile,Proposed manifold,RH,attitude_error,0.0022132462874999187,0.00105253449637334,5,5,75,75
+test,mobile,Proposed manifold,RH,q_value_nrmse,0.03695157566853445,0.007181784013703872,5,5,75,75
+test,mobile,Proposed manifold,RH,stationary_fraction,1.0,0.0,5,5,75,75
+test,mobile,Proposed manifold,RH,max_stationarity,1.5292227640033222e-06,3.7317976892068105e-07,5,5,75,75
+test,mobile,Proposed manifold,RH,seconds,1.5787262943996274,0.11486157011885818,5,5,75,75
+test,mobile,Proposed manifold,RH,input_energy,4.271401880516208,0.4098450734836231,5,5,75,75
+test,mobile,Proposed manifold,RH,bound_fraction,0.10372222222222223,0.006234858201284405,5,5,75,75
+test,mobile,Proposed manifold,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,mobile,Proposed manifold,RH,terminal_pose_reached_pct,100.0,0.0,5,5,75,75
+test,mobile,Fernandez-Ayala,OL,objective,8.52300265027607,0.5083295416823269,5,5,75,75
+test,mobile,Fernandez-Ayala,OL,gap_pct,45.92203975615128,6.720288801153306,5,5,75,75
+test,mobile,Fernandez-Ayala,OL,control_rmse,0.19302543764073432,0.022674258670735945,5,5,75,75
+test,mobile,Fernandez-Ayala,OL,prediction_nrmse,0.0007942785347397742,0.00017332666294872748,5,5,75,75
+test,mobile,Fernandez-Ayala,OL,terminal_state,0.10312261233972256,0.014083827425210865,5,5,75,75
+test,mobile,Fernandez-Ayala,OL,position_error,0.059107796671540015,0.008290838093975753,5,5,75,75
+test,mobile,Fernandez-Ayala,OL,attitude_error,0.06201934764085275,0.0650449119087919,5,5,75,75
+test,mobile,Fernandez-Ayala,OL,q_value_nrmse,0.7882307731945262,0.021548551030727836,5,5,75,75
+test,mobile,Fernandez-Ayala,OL,stationary_fraction,1.0,0.0,5,5,75,75
+test,mobile,Fernandez-Ayala,OL,max_stationarity,1.1706955800803304e-07,1.0552679808396078e-08,5,5,75,75
+test,mobile,Fernandez-Ayala,OL,seconds,0.16634484443949382,0.01073031357652898,5,5,75,75
+test,mobile,Fernandez-Ayala,OL,input_energy,2.4722947545556933,0.20805695225060136,5,5,75,75
+test,mobile,Fernandez-Ayala,OL,bound_fraction,0.047111111111111104,0.005822079090691879,5,5,75,75
+test,mobile,Fernandez-Ayala,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,mobile,Fernandez-Ayala,OL,terminal_pose_reached_pct,37.33333333333333,24.312776705080626,5,5,75,75
+test,mobile,Fernandez-Ayala,RH,objective,8.521223258760308,0.5098557573618695,5,5,75,75
+test,mobile,Fernandez-Ayala,RH,gap_pct,45.892372545338226,6.729016001621584,5,5,75,75
+test,mobile,Fernandez-Ayala,RH,control_rmse,0.19303135857772663,0.022663130208622036,5,5,75,75
+test,mobile,Fernandez-Ayala,RH,prediction_nrmse,1.982059103265266e-05,1.7974720076946019e-06,5,5,75,75
+test,mobile,Fernandez-Ayala,RH,terminal_state,0.10314650295877792,0.014124382862848376,5,5,75,75
+test,mobile,Fernandez-Ayala,RH,position_error,0.05913520589197019,0.008294907267396153,5,5,75,75
+test,mobile,Fernandez-Ayala,RH,attitude_error,0.062029571460166,0.06490530092042072,5,5,75,75
+test,mobile,Fernandez-Ayala,RH,q_value_nrmse,0.7882307731945262,0.021548551030727836,5,5,75,75
+test,mobile,Fernandez-Ayala,RH,stationary_fraction,1.0,0.0,5,5,75,75
+test,mobile,Fernandez-Ayala,RH,max_stationarity,2.549855027549405e-07,6.682295337073832e-08,5,5,75,75
+test,mobile,Fernandez-Ayala,RH,seconds,0.772702689426757,0.04729419618704212,5,5,75,75
+test,mobile,Fernandez-Ayala,RH,input_energy,2.472613957724289,0.20824332836071557,5,5,75,75
+test,mobile,Fernandez-Ayala,RH,bound_fraction,0.047111111111111104,0.005822079090691879,5,5,75,75
+test,mobile,Fernandez-Ayala,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,mobile,Fernandez-Ayala,RH,terminal_pose_reached_pct,37.33333333333333,24.312776705080626,5,5,75,75
+test,mobile,Jabbari Asl,OL,objective,1005.9096572846189,63.4884643395225,5,5,75,75
+test,mobile,Jabbari Asl,OL,gap_pct,26804.052527271888,8117.345979086563,5,5,75,75
+test,mobile,Jabbari Asl,OL,control_rmse,0.3883179999334282,0.027759693939936592,5,5,75,75
+test,mobile,Jabbari Asl,OL,prediction_nrmse,9.819351575815067e-17,5.291955179177842e-17,5,5,75,75
+test,mobile,Jabbari Asl,OL,terminal_state,4.965152229991644,0.03409203713621973,5,5,75,75
+test,mobile,Jabbari Asl,OL,position_error,2.9751536351380135,0.0206689732228498,5,5,75,75
+test,mobile,Jabbari Asl,OL,attitude_error,0.6530675291805532,0.3043086048553341,5,5,75,75
+test,mobile,Jabbari Asl,OL,q_value_nrmse,0.9782405834757467,0.08597729427987826,5,5,75,75
+test,mobile,Jabbari Asl,OL,stationary_fraction,0.8400000000000001,0.059628479399994376,5,5,75,75
+test,mobile,Jabbari Asl,OL,max_stationarity,6.553591828139062e-06,1.8775932992057222e-06,5,5,75,75
+test,mobile,Jabbari Asl,OL,seconds,0.14096230512019248,0.013210150937968701,5,5,75,75
+test,mobile,Jabbari Asl,OL,input_energy,4.1060032408975555,0.8356998713719259,5,5,75,75
+test,mobile,Jabbari Asl,OL,bound_fraction,0.5093888888888889,0.0035971954095954874,5,5,75,75
+test,mobile,Jabbari Asl,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,mobile,Jabbari Asl,OL,terminal_pose_reached_pct,0.0,0.0,5,5,75,75
+test,mobile,Jabbari Asl,RH,objective,1005.9096574223043,63.488464875908726,5,5,75,75
+test,mobile,Jabbari Asl,RH,gap_pct,26804.052526044798,8117.345978178252,5,5,75,75
+test,mobile,Jabbari Asl,RH,control_rmse,0.388317998387589,0.027759694889172102,5,5,75,75
+test,mobile,Jabbari Asl,RH,prediction_nrmse,1.7783415138455236e-18,1.15544735123724e-18,5,5,75,75
+test,mobile,Jabbari Asl,RH,terminal_state,4.965152229914439,0.03409204353459969,5,5,75,75
+test,mobile,Jabbari Asl,RH,position_error,2.9751536352781693,0.02066897736544702,5,5,75,75
+test,mobile,Jabbari Asl,RH,attitude_error,0.653067524731515,0.30430854963997367,5,5,75,75
+test,mobile,Jabbari Asl,RH,q_value_nrmse,0.9782405834757467,0.08597729427987826,5,5,75,75
+test,mobile,Jabbari Asl,RH,stationary_fraction,0.9936666666666667,0.007743974160756825,5,5,75,75
+test,mobile,Jabbari Asl,RH,max_stationarity,7.977350019249812e-06,2.2155735744370255e-06,5,5,75,75
+test,mobile,Jabbari Asl,RH,seconds,0.6686466800265285,0.10143953113502294,5,5,75,75
+test,mobile,Jabbari Asl,RH,input_energy,4.106003228057712,0.8356998685093805,5,5,75,75
+test,mobile,Jabbari Asl,RH,bound_fraction,0.5093888888888889,0.0035971954095954874,5,5,75,75
+test,mobile,Jabbari Asl,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,mobile,Jabbari Asl,RH,terminal_pose_reached_pct,0.0,0.0,5,5,75,75
+test,mobile,Annealed planner,OL,objective,37.0105296344432,2.280392600171827,5,5,75,75
+test,mobile,Annealed planner,OL,gap_pct,520.5197601329244,73.82968529888471,5,5,75,75
+test,mobile,Annealed planner,OL,control_rmse,0.9923054713679059,0.017927215051815343,5,5,75,75
+test,mobile,Annealed planner,OL,prediction_nrmse,0.09027205452369266,0.0037626175121532037,5,5,75,75
+test,mobile,Annealed planner,OL,terminal_state,0.42124469514786905,0.04194867777579354,5,5,75,75
+test,mobile,Annealed planner,OL,position_error,0.23912943083983168,0.017136169323150714,5,5,75,75
+test,mobile,Annealed planner,OL,attitude_error,0.2898804985451097,0.08789394292755272,5,5,75,75
+test,mobile,Annealed planner,OL,q_value_nrmse,0.12828239370972117,0.041920905386040014,5,5,75,75
+test,mobile,Annealed planner,OL,stationary_fraction,0.0,0.0,5,5,75,75
+test,mobile,Annealed planner,OL,max_stationarity,1.6181914617579445,0.09965031662062683,5,5,75,75
+test,mobile,Annealed planner,OL,seconds,0.027474108399959125,0.0001786775436041691,5,5,75,75
+test,mobile,Annealed planner,OL,input_energy,22.255092390545492,0.6533164721587589,5,5,75,75
+test,mobile,Annealed planner,OL,bound_fraction,5.555555555555556e-05,0.00012422599874998834,5,5,75,75
+test,mobile,Annealed planner,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,mobile,Annealed planner,OL,terminal_pose_reached_pct,0.0,0.0,5,5,75,75
+test,mobile,Annealed planner,RH,objective,14.958809471948788,0.8572731605450601,5,5,75,75
+test,mobile,Annealed planner,RH,gap_pct,185.43697745591467,48.17622903408717,5,5,75,75
+test,mobile,Annealed planner,RH,control_rmse,0.7963912979194708,0.03121180354939725,5,5,75,75
+test,mobile,Annealed planner,RH,prediction_nrmse,0.0004069278780828367,3.1873071612404894e-05,5,5,75,75
+test,mobile,Annealed planner,RH,terminal_state,0.05141803192618575,0.007425109029595525,5,5,75,75
+test,mobile,Annealed planner,RH,position_error,0.03046470480562234,0.004547912859783028,5,5,75,75
+test,mobile,Annealed planner,RH,attitude_error,0.015561958169023487,0.007511854701564502,5,5,75,75
+test,mobile,Annealed planner,RH,q_value_nrmse,0.12828239370972117,0.041920905386040014,5,5,75,75
+test,mobile,Annealed planner,RH,stationary_fraction,0.008333333333333333,0.0,5,5,75,75
+test,mobile,Annealed planner,RH,max_stationarity,1.830407845243326,0.14791714216718532,5,5,75,75
+test,mobile,Annealed planner,RH,seconds,1.4866783948931457,0.010089494192930348,5,5,75,75
+test,mobile,Annealed planner,RH,input_energy,15.251196502577262,0.922114987179555,5,5,75,75
+test,mobile,Annealed planner,RH,bound_fraction,0.0,0.0,5,5,75,75
+test,mobile,Annealed planner,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,mobile,Annealed planner,RH,terminal_pose_reached_pct,90.66666666666666,11.155467020454342,5,5,75,75
+test,drone,Central planner,OL,objective,56.514431378227734,6.9944523430130525,5,5,75,75
+test,drone,Central planner,OL,gap_pct,0.0,0.0,5,5,75,75
+test,drone,Central planner,OL,control_rmse,0.0,0.0,5,5,75,75
+test,drone,Central planner,OL,prediction_nrmse,0.0,0.0,5,5,75,75
+test,drone,Central planner,OL,terminal_state,0.9847442577869387,0.05493105462299948,5,5,75,75
+test,drone,Central planner,OL,position_error,0.06304259197624659,0.006567204787389283,5,5,75,75
+test,drone,Central planner,OL,attitude_error,0.09622262119294904,0.006571973748826838,5,5,75,75
+test,drone,Central planner,OL,q_value_nrmse,0.0,0.0,5,5,75,75
+test,drone,Central planner,OL,stationary_fraction,1.0,0.0,5,5,75,75
+test,drone,Central planner,OL,max_stationarity,3.0178085425636157e-06,1.011491488680506e-06,5,5,75,75
+test,drone,Central planner,OL,seconds,0.29741401390657607,0.03150637307169693,5,5,75,75
+test,drone,Central planner,OL,input_energy,0.4379865694001238,0.06407967017729892,5,5,75,75
+test,drone,Central planner,OL,bound_fraction,0.021875,0.006780841961610175,5,5,75,75
+test,drone,Central planner,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,drone,Central planner,OL,terminal_pose_reached_pct,29.333333333333332,7.60116950066092,5,5,75,75
+test,drone,Central planner,RH,objective,56.51443137822038,6.994452343012443,5,5,75,75
+test,drone,Central planner,RH,gap_pct,-1.4359920659975009e-11,9.99182567247029e-12,5,5,75,75
+test,drone,Central planner,RH,control_rmse,1.536259528358005e-07,8.33855145690359e-08,5,5,75,75
+test,drone,Central planner,RH,prediction_nrmse,0.0,0.0,5,5,75,75
+test,drone,Central planner,RH,terminal_state,0.9847445537088241,0.05493097412059595,5,5,75,75
+test,drone,Central planner,RH,position_error,0.0630425914296312,0.0065672050823186254,5,5,75,75
+test,drone,Central planner,RH,attitude_error,0.09622262033840419,0.006571972819191443,5,5,75,75
+test,drone,Central planner,RH,q_value_nrmse,0.0,0.0,5,5,75,75
+test,drone,Central planner,RH,stationary_fraction,1.0,0.0,5,5,75,75
+test,drone,Central planner,RH,max_stationarity,4.216389969364867e-06,7.170570944415009e-07,5,5,75,75
+test,drone,Central planner,RH,seconds,0.35863114895997567,0.03714968993684518,5,5,75,75
+test,drone,Central planner,RH,input_energy,0.43798655433638317,0.06407965188540392,5,5,75,75
+test,drone,Central planner,RH,bound_fraction,0.021875,0.006780841961610175,5,5,75,75
+test,drone,Central planner,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,drone,Central planner,RH,terminal_pose_reached_pct,29.333333333333332,7.60116950066092,5,5,75,75
+test,drone,Proposed lifted,OL,objective,61.65677712703632,4.459052735182486,5,5,75,75
+test,drone,Proposed lifted,OL,gap_pct,11.10986205305338,7.4826782173332544,5,5,75,75
+test,drone,Proposed lifted,OL,control_rmse,0.03920407877984352,0.00606580941665559,5,5,75,75
+test,drone,Proposed lifted,OL,prediction_nrmse,0.3618156268401752,0.08616056227997046,5,5,75,75
+test,drone,Proposed lifted,OL,terminal_state,2.9467060651942587,0.5281321657516778,5,5,75,75
+test,drone,Proposed lifted,OL,position_error,0.18104968714486003,0.037651137164712405,5,5,75,75
+test,drone,Proposed lifted,OL,attitude_error,0.10302950024852879,0.011048664974956511,5,5,75,75
+test,drone,Proposed lifted,OL,q_value_nrmse,1.6262942312272421,0.5240877614789202,5,5,75,75
+test,drone,Proposed lifted,OL,stationary_fraction,0.9866666666666667,0.029814239699997188,5,5,75,75
+test,drone,Proposed lifted,OL,max_stationarity,3.1053635326328914e-06,4.037643390051487e-07,5,5,75,75
+test,drone,Proposed lifted,OL,seconds,1.0912581478400776,0.17086717950296448,5,5,75,75
+test,drone,Proposed lifted,OL,input_energy,0.4316659702663682,0.06252900119748471,5,5,75,75
+test,drone,Proposed lifted,OL,bound_fraction,0.018958333333333334,0.006212998107686104,5,5,75,75
+test,drone,Proposed lifted,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,drone,Proposed lifted,OL,terminal_pose_reached_pct,5.333333333333334,2.9814239699997196,5,5,75,75
+test,drone,Proposed lifted,RH,objective,56.81999967850485,6.922608021003295,5,5,75,75
+test,drone,Proposed lifted,RH,gap_pct,0.6837470882883886,0.38565132148468506,5,5,75,75
+test,drone,Proposed lifted,RH,control_rmse,0.038404685944013625,0.004584690164284444,5,5,75,75
+test,drone,Proposed lifted,RH,prediction_nrmse,0.008961279158352781,0.0015549985468715159,5,5,75,75
+test,drone,Proposed lifted,RH,terminal_state,1.0391826501426646,0.0578311794998609,5,5,75,75
+test,drone,Proposed lifted,RH,position_error,0.06464153495723611,0.0063522054779496205,5,5,75,75
+test,drone,Proposed lifted,RH,attitude_error,0.09537080478897719,0.00833115835687549,5,5,75,75
+test,drone,Proposed lifted,RH,q_value_nrmse,1.6262942312272421,0.5240877614789202,5,5,75,75
+test,drone,Proposed lifted,RH,stationary_fraction,0.9991666666666668,0.001141088661469092,5,5,75,75
+test,drone,Proposed lifted,RH,max_stationarity,8.548944077756207e-06,1.0051245470261818e-07,5,5,75,75
+test,drone,Proposed lifted,RH,seconds,2.838832424426122,0.33350470058637083,5,5,75,75
+test,drone,Proposed lifted,RH,input_energy,0.4331878802546177,0.06519846908452118,5,5,75,75
+test,drone,Proposed lifted,RH,bound_fraction,0.01927083333333333,0.006690225301388088,5,5,75,75
+test,drone,Proposed lifted,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,drone,Proposed lifted,RH,terminal_pose_reached_pct,29.333333333333336,7.6011695006609195,5,5,75,75
+test,drone,Proposed manifold,OL,objective,75.42218265330295,24.501006940023395,5,5,75,75
+test,drone,Proposed manifold,OL,gap_pct,26.514285219606755,35.99845906559969,5,5,75,75
+test,drone,Proposed manifold,OL,control_rmse,0.04791306003090997,0.019664855257299777,5,5,75,75
+test,drone,Proposed manifold,OL,prediction_nrmse,0.4613026498021884,0.1951983120649128,5,5,75,75
+test,drone,Proposed manifold,OL,terminal_state,4.05935100286789,1.6738617358020318,5,5,75,75
+test,drone,Proposed manifold,OL,position_error,0.2148620178117469,0.09204925300763407,5,5,75,75
+test,drone,Proposed manifold,OL,attitude_error,0.15131356552249814,0.0777571659680903,5,5,75,75
+test,drone,Proposed manifold,OL,q_value_nrmse,2.1908281756396355,1.0982538136365239,5,5,75,75
+test,drone,Proposed manifold,OL,stationary_fraction,0.9600000000000002,0.059628479399994376,5,5,75,75
+test,drone,Proposed manifold,OL,max_stationarity,0.023880516520445302,0.05339060925536858,5,5,75,75
+test,drone,Proposed manifold,OL,seconds,0.6920843315997627,0.043501396675359,5,5,75,75
+test,drone,Proposed manifold,OL,input_energy,0.4516610170747889,0.061727192163556655,5,5,75,75
+test,drone,Proposed manifold,OL,bound_fraction,0.018125,0.005885647119381937,5,5,75,75
+test,drone,Proposed manifold,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,drone,Proposed manifold,OL,terminal_pose_reached_pct,4.0,3.6514837167011076,5,5,75,75
+test,drone,Proposed manifold,RH,objective,58.779616016249086,7.483016068151646,5,5,75,75
+test,drone,Proposed manifold,RH,gap_pct,4.977019968829941,8.432452187262413,5,5,75,75
+test,drone,Proposed manifold,RH,control_rmse,0.04694498634333947,0.017590941722223336,5,5,75,75
+test,drone,Proposed manifold,RH,prediction_nrmse,0.01763195460355111,0.01579273970902478,5,5,75,75
+test,drone,Proposed manifold,RH,terminal_state,1.850883481188098,1.3786809915764362,5,5,75,75
+test,drone,Proposed manifold,RH,position_error,0.07851814908708257,0.02253585312927157,5,5,75,75
+test,drone,Proposed manifold,RH,attitude_error,0.13692098557891866,0.08207616029163159,5,5,75,75
+test,drone,Proposed manifold,RH,q_value_nrmse,2.1908281756396355,1.0982538136365239,5,5,75,75
+test,drone,Proposed manifold,RH,stationary_fraction,0.9933333333333334,0.009478594305064451,5,5,75,75
+test,drone,Proposed manifold,RH,max_stationarity,0.025276274445300107,0.056499133993289694,5,5,75,75
+test,drone,Proposed manifold,RH,seconds,2.20480981939967,0.2641448430642249,5,5,75,75
+test,drone,Proposed manifold,RH,input_energy,0.44154917255288295,0.06209374637414201,5,5,75,75
+test,drone,Proposed manifold,RH,bound_fraction,0.017604166666666667,0.0063404907473055,5,5,75,75
+test,drone,Proposed manifold,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,drone,Proposed manifold,RH,terminal_pose_reached_pct,20.0,15.63471919941143,5,5,75,75
+test,drone,Fernandez-Ayala,OL,objective,10184.66955813795,1794.4842922445553,5,5,33,75
+test,drone,Fernandez-Ayala,OL,gap_pct,20939.413230184357,7299.859119961936,5,5,33,75
+test,drone,Fernandez-Ayala,OL,control_rmse,0.903482423469797,0.16134957590644747,5,5,33,75
+test,drone,Fernandez-Ayala,OL,prediction_nrmse,1.7849851466112736e+17,2.216747212245226e+17,5,5,33,75
+test,drone,Fernandez-Ayala,OL,terminal_state,136.58390531140796,19.47807020081305,5,5,33,75
+test,drone,Fernandez-Ayala,OL,position_error,8.040524752650542,1.1854571735318375,5,5,33,75
+test,drone,Fernandez-Ayala,OL,attitude_error,1.9758170766124166,0.34550874066174686,5,5,33,75
+test,drone,Fernandez-Ayala,OL,q_value_nrmse,0.5528562865321444,0.08450440164224882,5,5,75,75
+test,drone,Fernandez-Ayala,OL,stationary_fraction,0.0,0.0,5,5,33,75
+test,drone,Fernandez-Ayala,OL,max_stationarity,1.897447076004362,0.17753522995663723,5,5,33,75
+test,drone,Fernandez-Ayala,OL,seconds,0.7153489274443032,0.3884769956452471,5,5,33,75
+test,drone,Fernandez-Ayala,OL,input_energy,4.863476971033266,1.7394934255553234,5,5,33,75
+test,drone,Fernandez-Ayala,OL,bound_fraction,0.37562624007936507,0.23958318329780415,5,5,33,75
+test,drone,Fernandez-Ayala,OL,execution_completed_pct,44.0,18.012341448141726,5,5,75,75
+test,drone,Fernandez-Ayala,OL,terminal_pose_reached_pct,0.0,0.0,5,5,75,75
+test,drone,Fernandez-Ayala,RH,objective,10855.64929801257,444.47602172648624,5,5,47,75
+test,drone,Fernandez-Ayala,RH,gap_pct,30692.395245281623,8455.34160692543,5,5,47,75
+test,drone,Fernandez-Ayala,RH,control_rmse,0.971292912322921,0.03448829805918868,5,5,47,75
+test,drone,Fernandez-Ayala,RH,prediction_nrmse,166.83609936000335,55.970842735036854,5,5,47,75
+test,drone,Fernandez-Ayala,RH,terminal_state,146.09842311115733,6.908477112886701,5,5,47,75
+test,drone,Fernandez-Ayala,RH,position_error,8.682049063750176,0.2029475308408267,5,5,47,75
+test,drone,Fernandez-Ayala,RH,attitude_error,1.9892451985640514,0.3233260791477866,5,5,47,75
+test,drone,Fernandez-Ayala,RH,q_value_nrmse,0.5528562865321444,0.08450440164224882,5,5,75,75
+test,drone,Fernandez-Ayala,RH,stationary_fraction,0.06130681818181818,0.012093362893710399,5,5,47,75
+test,drone,Fernandez-Ayala,RH,max_stationarity,2.0,0.0,5,5,47,75
+test,drone,Fernandez-Ayala,RH,seconds,8.891107722275912,2.918565393860459,5,5,47,75
+test,drone,Fernandez-Ayala,RH,input_energy,5.522835735428892,0.2600842847009559,5,5,47,75
+test,drone,Fernandez-Ayala,RH,bound_fraction,0.315999053030303,0.07799185954818418,5,5,47,75
+test,drone,Fernandez-Ayala,RH,execution_completed_pct,62.666666666666664,13.824294235551813,5,5,75,75
+test,drone,Fernandez-Ayala,RH,terminal_pose_reached_pct,0.0,0.0,5,5,75,75
+test,drone,Jabbari Asl,OL,objective,3.5022198391006525e+29,6.0660227005978346e+29,3,5,3,75
+test,drone,Jabbari Asl,OL,gap_pct,1.9108643426216962e+30,3.309714127792425e+30,3,5,3,75
+test,drone,Jabbari Asl,OL,control_rmse,0.8371687021494854,0.16603119009598025,3,5,3,75
+test,drone,Jabbari Asl,OL,prediction_nrmse,0.0,0.0,3,5,3,75
+test,drone,Jabbari Asl,OL,terminal_state,848961961277495.6,1470445020127652.2,3,5,3,75
+test,drone,Jabbari Asl,OL,position_error,10.203903756547447,0.4714887156916758,3,5,3,75
+test,drone,Jabbari Asl,OL,attitude_error,2.490038760138987,0.34005255778249827,3,5,3,75
+test,drone,Jabbari Asl,OL,q_value_nrmse,0.9951679151453428,0.019902338388645587,5,5,75,75
+test,drone,Jabbari Asl,OL,stationary_fraction,0.0,0.0,3,5,3,75
+test,drone,Jabbari Asl,OL,max_stationarity,1.2821755931218102,1.1130198680558927,3,5,3,75
+test,drone,Jabbari Asl,OL,seconds,0.2922474723333532,0.021203104818959803,3,5,3,75
+test,drone,Jabbari Asl,OL,input_energy,4.329604020609236,1.7039563651278922,3,5,3,75
+test,drone,Jabbari Asl,OL,bound_fraction,0.3385416666666667,0.5331613899264774,3,5,3,75
+test,drone,Jabbari Asl,OL,execution_completed_pct,4.0,3.6514837167011076,5,5,75,75
+test,drone,Jabbari Asl,OL,terminal_pose_reached_pct,0.0,0.0,5,5,75,75
+test,drone,Jabbari Asl,RH,objective,16971.735153282352,,1,5,1,75
+test,drone,Jabbari Asl,RH,gap_pct,53980.736338412215,,1,5,1,75
+test,drone,Jabbari Asl,RH,control_rmse,1.0226576613746696,,1,5,1,75
+test,drone,Jabbari Asl,RH,prediction_nrmse,0.0,,1,5,1,75
+test,drone,Jabbari Asl,RH,terminal_state,187.46981377312105,,1,5,1,75
+test,drone,Jabbari Asl,RH,position_error,10.745724183486551,,1,5,1,75
+test,drone,Jabbari Asl,RH,attitude_error,2.0990304619882245,,1,5,1,75
+test,drone,Jabbari Asl,RH,q_value_nrmse,0.9951679151453428,0.019902338388645587,5,5,75,75
+test,drone,Jabbari Asl,RH,stationary_fraction,0.96875,,1,5,1,75
+test,drone,Jabbari Asl,RH,max_stationarity,2.997338722798837e-05,,1,5,1,75
+test,drone,Jabbari Asl,RH,seconds,0.29405462500290014,,1,5,1,75
+test,drone,Jabbari Asl,RH,input_energy,6.151008212734773,,1,5,1,75
+test,drone,Jabbari Asl,RH,bound_fraction,0.953125,,1,5,1,75
+test,drone,Jabbari Asl,RH,execution_completed_pct,1.3333333333333335,2.98142396999972,5,5,75,75
+test,drone,Jabbari Asl,RH,terminal_pose_reached_pct,0.0,0.0,5,5,75,75
+test,drone,Annealed planner,OL,objective,179.85184418075139,30.698213001396727,5,5,75,75
+test,drone,Annealed planner,OL,gap_pct,291.77056221308317,96.21601283767458,5,5,75,75
+test,drone,Annealed planner,OL,control_rmse,0.5392239862266492,0.005657857363655427,5,5,75,75
+test,drone,Annealed planner,OL,prediction_nrmse,1.566723784793362,0.49369086721510536,5,5,75,75
+test,drone,Annealed planner,OL,terminal_state,13.767089933962776,2.861637389145653,5,5,75,75
+test,drone,Annealed planner,OL,position_error,0.7402757868903798,0.14103674670769004,5,5,75,75
+test,drone,Annealed planner,OL,attitude_error,0.46478021797440594,0.10829841107070093,5,5,75,75
+test,drone,Annealed planner,OL,q_value_nrmse,1.6262942312272421,0.5240877614789202,5,5,75,75
+test,drone,Annealed planner,OL,stationary_fraction,0.0,0.0,5,5,75,75
+test,drone,Annealed planner,OL,max_stationarity,1.9797289259572135,0.01042706438722634,5,5,75,75
+test,drone,Annealed planner,OL,seconds,0.031113337746646718,0.006614719929916675,5,5,75,75
+test,drone,Annealed planner,OL,input_energy,1.5822637500351595,0.05538823273028831,5,5,75,75
+test,drone,Annealed planner,OL,bound_fraction,0.00020833333333333332,0.000285272165367274,5,5,75,75
+test,drone,Annealed planner,OL,execution_completed_pct,100.0,0.0,5,5,75,75
+test,drone,Annealed planner,OL,terminal_pose_reached_pct,0.0,0.0,5,5,75,75
+test,drone,Annealed planner,RH,objective,84.61687677347027,6.530054080162161,5,5,75,75
+test,drone,Annealed planner,RH,gap_pct,69.4878895783073,12.555967604487003,5,5,75,75
+test,drone,Annealed planner,RH,control_rmse,0.48112361128155906,0.0114121519647311,5,5,75,75
+test,drone,Annealed planner,RH,prediction_nrmse,0.057994585931571176,0.010338015510842161,5,5,75,75
+test,drone,Annealed planner,RH,terminal_state,2.582117287494401,0.6886743134060686,5,5,75,75
+test,drone,Annealed planner,RH,position_error,0.17425765823107783,0.03520250249817556,5,5,75,75
+test,drone,Annealed planner,RH,attitude_error,0.15450594802319428,0.028141678273396763,5,5,75,75
+test,drone,Annealed planner,RH,q_value_nrmse,1.6262942312272421,0.5240877614789202,5,5,75,75
+test,drone,Annealed planner,RH,stationary_fraction,0.03125,0.0,5,5,75,75
+test,drone,Annealed planner,RH,max_stationarity,1.9987550357274368,0.0008869977387093737,5,5,75,75
+test,drone,Annealed planner,RH,seconds,0.49753031942644155,0.11229868665091998,5,5,75,75
+test,drone,Annealed planner,RH,input_energy,1.3934467772984385,0.06550414296732808,5,5,75,75
+test,drone,Annealed planner,RH,bound_fraction,0.0,0.0,5,5,75,75
+test,drone,Annealed planner,RH,execution_completed_pct,100.0,0.0,5,5,75,75
+test,drone,Annealed planner,RH,terminal_pose_reached_pct,0.0,0.0,5,5,75,75
+ablation_stationary,linear,Selected cubic,OL,objective,10.202682165272183,0.2700788299493321,5,5,75,75
+ablation_stationary,linear,Selected cubic,OL,gap_pct,0.00041553543676098315,0.00012387966610789567,5,5,75,75
+ablation_stationary,linear,Selected cubic,OL,control_rmse,0.0009104046855680341,0.00010347111090231604,5,5,75,75
+ablation_stationary,linear,Selected cubic,OL,prediction_nrmse,0.00011487657257012577,1.8059528116659834e-05,5,5,75,75
+ablation_stationary,linear,Selected cubic,OL,terminal_state,0.13036773209447974,0.012334090715607551,5,5,75,75
+ablation_stationary,linear,Selected cubic,OL,position_error,,,0,5,0,75
+ablation_stationary,linear,Selected cubic,OL,attitude_error,,,0,5,0,75
+ablation_stationary,linear,Selected cubic,OL,q_value_nrmse,0.25502472997206416,0.05237606842149693,5,5,75,75
+ablation_stationary,linear,Selected cubic,OL,stationary_fraction,1.0,0.0,5,5,75,75
+ablation_stationary,linear,Selected cubic,OL,max_stationarity,5.1578486267252715e-08,7.474501938365084e-09,5,5,75,75
+ablation_stationary,linear,Selected cubic,OL,seconds,0.00792267560037241,0.00037410042420275705,5,5,75,75
+ablation_stationary,linear,Selected cubic,OL,input_energy,0.40872666989657375,0.037182762068808745,5,5,75,75
+ablation_stationary,linear,Selected cubic,OL,bound_fraction,0.048095238095238094,0.013111461811674632,5,5,75,75
+ablation_stationary,linear,Constant cost,OL,objective,10.215359183687115,0.26992948321404814,5,5,75,75
+ablation_stationary,linear,Constant cost,OL,gap_pct,0.12254879528680185,0.012207417232368139,5,5,75,75
+ablation_stationary,linear,Constant cost,OL,control_rmse,0.01154187814678309,0.0009679592849475579,5,5,75,75
+ablation_stationary,linear,Constant cost,OL,prediction_nrmse,0.00011105406974799995,1.6052566370993444e-05,5,5,75,75
+ablation_stationary,linear,Constant cost,OL,terminal_state,0.130971452231942,0.01106597619084668,5,5,75,75
+ablation_stationary,linear,Constant cost,OL,position_error,,,0,5,0,75
+ablation_stationary,linear,Constant cost,OL,attitude_error,,,0,5,0,75
+ablation_stationary,linear,Constant cost,OL,q_value_nrmse,0.6941817808474847,0.0812110775323545,5,5,75,75
+ablation_stationary,linear,Constant cost,OL,stationary_fraction,1.0,0.0,5,5,75,75
+ablation_stationary,linear,Constant cost,OL,max_stationarity,3.874932290124265e-08,7.646364096433792e-09,5,5,75,75
+ablation_stationary,linear,Constant cost,OL,seconds,0.007876871666424753,0.0010037468453224583,5,5,75,75
+ablation_stationary,linear,Constant cost,OL,input_energy,0.4008457445289708,0.03619372216217401,5,5,75,75
+ablation_stationary,linear,Constant cost,OL,bound_fraction,0.04904761904761905,0.012497165211438767,5,5,75,75
+ablation_stationary,linear,Stationarity weight 1,OL,objective,10.202756224458374,0.27007369461213226,5,5,75,75
+ablation_stationary,linear,Stationarity weight 1,OL,gap_pct,0.001235418164003299,0.00014356044473686508,5,5,75,75
+ablation_stationary,linear,Stationarity weight 1,OL,control_rmse,0.0016913463112324626,0.00013176453765818735,5,5,75,75
+ablation_stationary,linear,Stationarity weight 1,OL,prediction_nrmse,0.00011488450934841702,1.8051875520051403e-05,5,5,75,75
+ablation_stationary,linear,Stationarity weight 1,OL,terminal_state,0.13041932284178426,0.012314842569159441,5,5,75,75
+ablation_stationary,linear,Stationarity weight 1,OL,position_error,,,0,5,0,75
+ablation_stationary,linear,Stationarity weight 1,OL,attitude_error,,,0,5,0,75
+ablation_stationary,linear,Stationarity weight 1,OL,q_value_nrmse,0.23817069477261713,0.04422850148078626,5,5,75,75
+ablation_stationary,linear,Stationarity weight 1,OL,stationary_fraction,1.0,0.0,5,5,75,75
+ablation_stationary,linear,Stationarity weight 1,OL,max_stationarity,5.0517945272196766e-08,8.151182316887681e-09,5,5,75,75
+ablation_stationary,linear,Stationarity weight 1,OL,seconds,0.008834337759860016,0.0008593613016325654,5,5,75,75
+ablation_stationary,linear,Stationarity weight 1,OL,input_energy,0.4088058540489297,0.03729885189328195,5,5,75,75
+ablation_stationary,linear,Stationarity weight 1,OL,bound_fraction,0.047619047619047616,0.012542444943872307,5,5,75,75
+ablation_stationary,linear,Input uncertainty x3,OL,objective,10.202682160923032,0.27007888249449113,5,5,75,75
+ablation_stationary,linear,Input uncertainty x3,OL,gap_pct,0.00041566758298709294,0.00012415377575665995,5,5,75,75
+ablation_stationary,linear,Input uncertainty x3,OL,control_rmse,0.0009103064368778449,0.00010383051526433218,5,5,75,75
+ablation_stationary,linear,Input uncertainty x3,OL,prediction_nrmse,0.00011512318027638237,1.8160717891529303e-05,5,5,75,75
+ablation_stationary,linear,Input uncertainty x3,OL,terminal_state,0.13036798207791328,0.012333976185256385,5,5,75,75
+ablation_stationary,linear,Input uncertainty x3,OL,position_error,,,0,5,0,75
+ablation_stationary,linear,Input uncertainty x3,OL,attitude_error,,,0,5,0,75
+ablation_stationary,linear,Input uncertainty x3,OL,q_value_nrmse,0.25527290313076084,0.05237325421427025,5,5,75,75
+ablation_stationary,linear,Input uncertainty x3,OL,stationary_fraction,1.0,0.0,5,5,75,75
+ablation_stationary,linear,Input uncertainty x3,OL,max_stationarity,5.0744993174200276e-08,9.874654763095284e-09,5,5,75,75
+ablation_stationary,linear,Input uncertainty x3,OL,seconds,0.008072238346309556,0.00040207818258933026,5,5,75,75
+ablation_stationary,linear,Input uncertainty x3,OL,input_energy,0.4087247217981102,0.037183988727202404,5,5,75,75
+ablation_stationary,linear,Input uncertainty x3,OL,bound_fraction,0.048095238095238094,0.013111461811674632,5,5,75,75
+ablation_stationary,drone,Selected cubic,OL,objective,60.1926546806101,9.794084181466532,5,5,72,75
+ablation_stationary,drone,Selected cubic,OL,gap_pct,12.551460053440323,7.527030323847022,5,5,72,75
+ablation_stationary,drone,Selected cubic,OL,control_rmse,0.039613992084985575,0.01493695823930329,5,5,72,75
+ablation_stationary,drone,Selected cubic,OL,prediction_nrmse,0.38258198281349637,0.05189772271019806,5,5,72,75
+ablation_stationary,drone,Selected cubic,OL,terminal_state,3.2828085473718476,0.4642423539876947,5,5,72,75
+ablation_stationary,drone,Selected cubic,OL,position_error,0.17825625765948044,0.020357499468693092,5,5,72,75
+ablation_stationary,drone,Selected cubic,OL,attitude_error,0.1338190268912914,0.07839804626115027,5,5,72,75
+ablation_stationary,drone,Selected cubic,OL,q_value_nrmse,2.1908281756396355,1.0982538136365239,5,5,75,75
+ablation_stationary,drone,Selected cubic,OL,stationary_fraction,1.0,0.0,5,5,72,75
+ablation_stationary,drone,Selected cubic,OL,max_stationarity,3.1842162345890934e-06,7.005859004074267e-07,5,5,72,75
+ablation_stationary,drone,Selected cubic,OL,seconds,0.6691560455807942,0.015327885883842386,5,5,72,75
+ablation_stationary,drone,Selected cubic,OL,input_energy,0.4200061193476806,0.07641957284624935,5,5,72,75
+ablation_stationary,drone,Selected cubic,OL,bound_fraction,0.016679830586080586,0.006519176949427495,5,5,72,75
+ablation_stationary,drone,Constant cost,OL,objective,1803.1612381297875,,1,5,6,75
+ablation_stationary,drone,Constant cost,OL,gap_pct,6917.536476284361,,1,5,6,75
+ablation_stationary,drone,Constant cost,OL,control_rmse,0.6680561857791161,,1,5,6,75
+ablation_stationary,drone,Constant cost,OL,prediction_nrmse,13.015251404116142,,1,5,6,75
+ablation_stationary,drone,Constant cost,OL,terminal_state,48.120708196651485,,1,5,6,75
+ablation_stationary,drone,Constant cost,OL,position_error,2.625157158219972,,1,5,6,75
+ablation_stationary,drone,Constant cost,OL,attitude_error,1.1940474337197886,,1,5,6,75
+ablation_stationary,drone,Constant cost,OL,q_value_nrmse,0.3740987155798724,0.06766501947853515,5,5,75,75
+ablation_stationary,drone,Constant cost,OL,stationary_fraction,1.0,,1,5,6,75
+ablation_stationary,drone,Constant cost,OL,max_stationarity,3.2244576445965753e-06,,1,5,6,75
+ablation_stationary,drone,Constant cost,OL,seconds,2.015021812499375,,1,5,6,75
+ablation_stationary,drone,Constant cost,OL,input_energy,2.926420053659912,,1,5,6,75
+ablation_stationary,drone,Constant cost,OL,bound_fraction,0.2916666666666667,,1,5,6,75
+ablation_stationary,drone,Stationarity weight 1,OL,objective,61.754066926366285,6.311973806008912,5,5,74,75
+ablation_stationary,drone,Stationarity weight 1,OL,gap_pct,11.30638571762153,5.897062243733448,5,5,74,75
+ablation_stationary,drone,Stationarity weight 1,OL,control_rmse,0.041310492494657056,0.009149860924310286,5,5,74,75
+ablation_stationary,drone,Stationarity weight 1,OL,prediction_nrmse,0.3875167961094011,0.051254825787883415,5,5,74,75
+ablation_stationary,drone,Stationarity weight 1,OL,terminal_state,3.1941237861591008,0.39771748359533854,5,5,74,75
+ablation_stationary,drone,Stationarity weight 1,OL,position_error,0.18835316707192176,0.026918952507347653,5,5,74,75
+ablation_stationary,drone,Stationarity weight 1,OL,attitude_error,0.11127680446431953,0.019434715984713698,5,5,74,75
+ablation_stationary,drone,Stationarity weight 1,OL,q_value_nrmse,1.9502474179257696,0.7609713990620842,5,5,75,75
+ablation_stationary,drone,Stationarity weight 1,OL,stationary_fraction,1.0,0.0,5,5,74,75
+ablation_stationary,drone,Stationarity weight 1,OL,max_stationarity,3.6113664772175584e-06,1.1948690797465758e-06,5,5,74,75
+ablation_stationary,drone,Stationarity weight 1,OL,seconds,0.554454060321247,0.051678777465613765,5,5,74,75
+ablation_stationary,drone,Stationarity weight 1,OL,input_energy,0.41722933298242193,0.06769767379706872,5,5,74,75
+ablation_stationary,drone,Stationarity weight 1,OL,bound_fraction,0.016465773809523812,0.006090496762281893,5,5,74,75
+ablation_stationary,drone,Input uncertainty x3,OL,objective,61.46214420789257,5.782450187111357,5,5,74,75
+ablation_stationary,drone,Input uncertainty x3,OL,gap_pct,12.692872338211297,8.067170268402728,5,5,74,75
+ablation_stationary,drone,Input uncertainty x3,OL,control_rmse,0.03942535155917197,0.010429760219039718,5,5,74,75
+ablation_stationary,drone,Input uncertainty x3,OL,prediction_nrmse,0.3882242628872558,0.06919273155751564,5,5,74,75
+ablation_stationary,drone,Input uncertainty x3,OL,terminal_state,3.264775346687871,0.34431760096350206,5,5,74,75
+ablation_stationary,drone,Input uncertainty x3,OL,position_error,0.18934998290974153,0.039669354968769756,5,5,74,75
+ablation_stationary,drone,Input uncertainty x3,OL,attitude_error,0.12084587993330217,0.043399789775269655,5,5,74,75
+ablation_stationary,drone,Input uncertainty x3,OL,q_value_nrmse,2.495704407655475,1.1988119352017763,5,5,75,75
+ablation_stationary,drone,Input uncertainty x3,OL,stationary_fraction,1.0,0.0,5,5,74,75
+ablation_stationary,drone,Input uncertainty x3,OL,max_stationarity,3.4174273389507576e-06,1.1134011503333531e-06,5,5,74,75
+ablation_stationary,drone,Input uncertainty x3,OL,seconds,0.7307658615352175,0.06566499773522837,5,5,74,75
+ablation_stationary,drone,Input uncertainty x3,OL,input_energy,0.42792632899072575,0.06623488241669402,5,5,74,75
+ablation_stationary,drone,Input uncertainty x3,OL,bound_fraction,0.017738095238095237,0.005678599505770658,5,5,74,75
