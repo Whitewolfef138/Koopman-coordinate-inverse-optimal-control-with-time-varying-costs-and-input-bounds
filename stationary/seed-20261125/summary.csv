@@ -1,0 +1,3 @@
+seed,degree,selected,dynamics_ridge,smooth,ridge,validation_rmse,completed,stationary,gap_pct,relative_phase_range
+20261125,0,False,0.1,0.0001,1e-06,0.025711119515926965,15,15,0.1575284791000501,0.0
+20261125,3,True,0.1,1e-06,1e-08,0.00788911472664586,15,15,0.034726814899090165,0.23203582206058096
